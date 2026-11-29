@@ -23,11 +23,9 @@ It allows users to add, view, search, issue, and return books through a menu-dri
 
 ## Project Files
 
-**Book.java**
-Represents a book and stores its details, including book ID, title, author, and issue status.
+- **Book.java** : Represents a book and stores its details, including book ID, title, author, and issue status.
 
-**Main.java**
-Contains the main method and handles library operations such as adding, viewing, searching, issuing, and returning books.
+- **Main.java** : Contains the main method and handles library operations such as adding, viewing, searching, issuing, and returning books.
 
 ## How to Run the Project
 
